@@ -29,8 +29,6 @@ python test_santa.py    # run the tests
 | 6 | Arriving at night: time zones | `night.py` | ✅ |
 | 🎮 | The game | | to do |
 
-The reasoning behind each algorithm is in [theory.md](theory.md).
-
 ## Results
 
 **10 cities**, where the optimum is known:
