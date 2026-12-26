@@ -78,7 +78,3 @@ The best tour is therefore at most 18.0% above the optimum, whatever the optimum
 | 1,000,000 | Serpentine | 20,819,878 | 3 s |
 
 Times depend on the computer. The random methods give different results with different seeds: a serious comparison needs several runs.
-
-## Note
-
-This project was developed by reasoning step by step with an AI assistant (Claude), which contributed to the code, tests and documentation.
