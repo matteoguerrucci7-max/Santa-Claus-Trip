@@ -1,6 +1,6 @@
 # 🎅 Santa Claus Trip
 
-<p align="center"><img src="assets/Santa.Gift" width="480" alt="Santa flying around the globe"></p>
+<p align="center"><img src="assets/Santa%20Gift.gif" width="640" alt="Santa on his sleigh"></p>
 
 What is the shortest tour that takes Santa to every house in the world and back to the North Pole?
 
