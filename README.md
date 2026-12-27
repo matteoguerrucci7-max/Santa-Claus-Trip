@@ -27,7 +27,7 @@ python test_santa.py    # run the tests
 | 4 | The certificate: how far are we from the optimum? | `certificate.py` | ✅ |
 | 5 | Millions of houses: the serpentine | `serpentine.py` | ✅ |
 | 6 | Arriving at night: time zones | `night.py` | ✅ |
-| 🎮 | The game | | to do |
+| 🎮 | **[Play Beat the elf](https://matteoguerrucci7-max.github.io/Santa-Claus-Trip/)** | ✅ |
 
 ## Results
 
@@ -76,3 +76,5 @@ The best tour is therefore at most 18.0% above the optimum, whatever the optimum
 | 1,000,000 | Serpentine | 20,819,878 | 3 s |
 
 Times depend on the computer. The random methods give different results with different seeds: a serious comparison needs several runs.
+
+
