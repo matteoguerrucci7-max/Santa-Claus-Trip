@@ -27,7 +27,7 @@ python test_santa.py    # run the tests
 | 4 | The certificate: how far are we from the optimum? | `certificate.py` | ✅ |
 | 5 | Millions of houses: the serpentine | `serpentine.py` | ✅ |
 | 6 | Arriving at night: time zones | `night.py` | ✅ |
-| 🎮 | **[Play Beat the elf](https://matteoguerrucci7-max.github.io/Santa-Claus-Trip/)** | ✅ |
+| 🎮 | **[Play Beat the elf](https://matteoguerrucci7-max.github.io/Santa-Claus-Trip/)** |`index.html ` | ✅|
 
 ## Results
 
