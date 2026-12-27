@@ -6,7 +6,7 @@ What is the shortest tour that takes Santa to every house in the world and back 
 
 This is the Travelling Salesman Problem (TSP) on a sphere. It is NP-hard: with many houses the exact optimum is out of reach, so the project starts from the exact solution for a few cities and works its way up to good approximate tours for a million houses.
 
-> **Status:** levels 1-6 complete. Final goal: an interactive Christmas-themed game.
+> > **Status:** all six levels and the game are complete.
 
 ## How to run
 
